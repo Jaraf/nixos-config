@@ -41,10 +41,12 @@
     git
     home-manager
     htop
+# Google Drive - Inicio
     kdePackages.kaccounts-integration
     kdePackages.kaccounts-providers
-    kdePackages.kcalc
     kdePackages.kio-gdrive
+# Google Drive - Fin
+    kdePackages.kcalc
     kdePackages.sddm-kcm
     pciutils
     # pulseaudio

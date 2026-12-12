@@ -42,6 +42,7 @@
     home-manager
     htop
     kdePackages.kcalc
+    kdePackages.kio-gdrive
     kdePackages.sddm-kcm
     pciutils
     # pulseaudio

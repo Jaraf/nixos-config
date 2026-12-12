@@ -45,6 +45,7 @@
     kdePackages.kaccounts-integration
     kdePackages.kaccounts-providers
     kdePackages.kio-gdrive
+    signond
 # Google Drive - Fin
     kdePackages.kcalc
     kdePackages.sddm-kcm

@@ -41,6 +41,8 @@
     git
     home-manager
     htop
+    kdePackages.kaccounts-integration
+    kdePackages.kaccounts-providers
     kdePackages.kcalc
     kdePackages.kio-gdrive
     kdePackages.sddm-kcm

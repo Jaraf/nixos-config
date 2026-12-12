@@ -41,12 +41,6 @@
     git
     home-manager
     htop
-# Google Drive - Inicio
-    kdePackages.kaccounts-integration
-    kdePackages.kaccounts-providers
-    kdePackages.kio-gdrive
-    signond
-# Google Drive - Fin
     kdePackages.kcalc
     kdePackages.sddm-kcm
     pciutils

@@ -3,6 +3,7 @@
 {
   imports = [
     ../../common/mangohud.nix
+    ../../common/rclone.nix
     ../../common/steam.nix
     ../../common/sunshine.nix
   ];

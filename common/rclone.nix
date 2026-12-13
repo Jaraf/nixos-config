@@ -1,7 +1,11 @@
-environment.systemPackages = with pkgs; [
-  rclone
-  fuse3
-  fuse
-];
+{ config, pkgs, lib, ... }:
 
-programs.fuse.userAllowOther = true;
+{
+  environment.systemPackages = with pkgs; [
+    rclone
+    fuse3
+    fuse
+  ];
+  
+  programs.fuse.userAllowOther = true;
+}
